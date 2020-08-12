@@ -2,7 +2,7 @@
 # Tools
 With new resources come new tools! Compressed Cobblestone adds many tiers of cobblestone tools to draw players into the plugin. This page will explain the crafting and usage of these tools.
 ## Important Mechanic
-Tools may only be used if you have enough levels to do so. This restriction also affects vanilla tools. Below are the tier/type of tools and the level required to use them.
+Tools may only be used if you have enough levels to do so. This restriction also affects vanilla tools. Below are the tier/type of tools and the level required to use them.<br>
 **T1 = Level 5**<br>
 **T2 = Level 10**<br>
 **Iron = Level 10**<br>
