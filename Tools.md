@@ -1,5 +1,6 @@
 [Back to Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 # Tools
+[[/images/cc_tools_all_small.png | All Tools]]
 With new resources come new tools! Compressed Cobblestone adds many tiers of cobblestone tools to draw players into the plugin. This page will explain the crafting and usage of these tools.
 ## Important Mechanic
 Tools may only be used if you have enough levels to do so. This restriction also affects vanilla tools. Below are the tier/type of tools and the level required to use them.<br>
@@ -19,37 +20,62 @@ Tools may only be used if you have enough levels to do so. This restriction also
 ## Crafting
 Crafting recipes for these new tools are not like the vanilla crafting recipes. Also, to discourage rushing, all tools require the previous tier of tools to craft. The previous tier of tools must not be damaged.
 
-In the following crafting depictions, cobblestones should be replaced with the respective tier of cobblestone (ex. T7 cobble for T7 pick) and tool (ex. T6 pick for T7 pick). All other resources are exact.
+In the following crafting depictions, cobblestones should be replaced with the respective tier of cobblestone (ex. T7 cobble for T7 pick) and tool (ex. T6 pick for T7 pick).
 ### Pickaxes
 #### Tiers 1-5
+[[/images/pick.png | Pickaxe Recipe]]
 #### Tiers 6-8
+Replace sticks with blaze rods.
 #### Tiers 9-10
+Replace sticks with end rods.
 ### Axes
 #### Tiers 1-5
+[[/images/axe.png | Axe Recipe]]
 #### Tiers 6-8
+Replace sticks with blaze rods.
 #### Tiers 9-10
+Replace sticks with end rods.
 ### Shovels
 #### Tiers 1-5
+[[/images/shovel.png | Shovel Recipe]]
 #### Tiers 6-8
+Replace sticks with blaze rods.
 #### Tiers 9-10
+Replace sticks with end rods.
 ### Hoes
 #### Tiers 1-5
+[[/images/hoe.png | Hoe Recipe]]
 #### Tiers 6-8
+Replace sticks with blaze rods.
 #### Tiers 9-10
+Replace sticks with end rods.
 ### Swords
 #### Tiers 1-5
+[[/images/sword.png | Sword Recipe]]
 #### Tiers 6-8
+Replace sticks with blaze rods.
 #### Tiers 9-10
+Replace sticks with end rods.
 ### Ranged Weapons
 The ranged weapons in this plugin actually change from bow (T1-T6) to crossbow (T7-T8) to trident (T9-T10). They are all still considered to be in the same class of ranged weapons.
 #### Tiers 1-5
+[[/images/range.png | Ranged Weapon Recipe]]
 #### Tiers 6-8
+Replace sticks with blaze rods.
+Replace string with slime balls.
 #### Tiers 9-10
+Replace sticks with end rods.
+Replace string with sponges.
 ### Shields
 Shields don't follow the normal progression but rather skip around in tiers. In addition, the vanilla recipe for shields has been replaced with a more difficult one (they become even more broken with this plugin's mechanics).
 #### Vanilla
+[[/images/shield_vanilla.png | Pickaxe Recipe]]
+Any type of plank can be used to craft a shield, just like the vanilla crafting recipe.
 #### Tier 5
+[[/images/shield.png | Pickaxe Recipe]]
 #### Tier 8
+Replace gold block with diamond block.
 #### Tier 10
+Replace gold block with netherite block.
 ## Repairing
-**Do not repair tools in an anvil.** They will become useless as custom tools. Instead, repair by combining the damaged tool with the respective tier of cobblestone in a crafting grid. **Normal tools can be repaired by cobblestone and bows with a stick and string.** 
+**Do not repair tools in an anvil.** They will become useless as custom tools. Instead, repair by combining the damaged tool with the respective tier of cobblestone in a crafting grid. **Normal tools can be repaired by cobblestone and bows with a stick and string.**
