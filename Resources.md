@@ -2,40 +2,60 @@
 # Resources
 Compressed Cobblestone offers a whole new class of cobblestone resources. This page will explain these resources as well as some other resources that may be handy in other recipes.
 ## Custom Resources [[/images/cc_resources_all.png | All Resources]]
-There are no textures for this plugin, so all custom resources will look like their vanilla blocks they are based on except enchanted. All resources will act like and become their vanilla blocks when placed. **Once placed, resources will lose their value as compressed cobblestone and become their vanilla blocks.** Feel free to use them as their vanilla counterparts though (especially late game with unobtainable items).
-### T1 Durable Cobblestone
-Vanilla block: Basalt
+The new resources added in this plugin are different tiers of compressed cobblestone. There are no textures for this plugin, so all compressed cobblestone will look like the vanilla blocks they are based on except enchanted. All compressed cobblestone will act like their vanilla blocks when placed and in the crafting table, with a few exceptions listed in the crafting sections of the wiki. **Once placed, resources will lose their value as compressed cobblestone and become their vanilla blocks.** Feel free to use them as their vanilla counterparts though (especially late game with unobtainable items).
+### List of Compressed Cobblestone Tiers In Order
+**T1 Durable Cobblestone**<br>
+Vanilla block: Basalt<br>
 Cobblestone amount: 3
-### T2 Resilient Cobblestone
-Vanilla block: Blackstone
+
+**T2 Resilient Cobblestone**<br>
+Vanilla block: Blackstone<br>
 Cobblestone amount: 9
-### T3 Metallic Cobblestone
-Vanilla block: Obsidian
+
+**T3 Metallic Cobblestone**<br>
+Vanilla block: Obsidian<br>
 Cobblestone amount: 27
-### T4 Gilded Cobblestone
-Vanilla block: Gilded Blackstone
+
+**T4 Gilded Cobblestone**<br>
+Vanilla block: Gilded Blackstone<br>
 Cobblestone amount: 81
-### T5 Shiny Cobblestone
-Vanilla block: Glowstone
+
+**T5 Shiny Cobblestone**<br>
+Vanilla block: Glowstone<br>
 Cobblestone amount: 243
-### T6 Blazing Cobblestone
-Vanilla block: Magma Block
+
+**T6 Blazing Cobblestone**<br>
+Vanilla block: Magma Block<br>
 Cobblestone amount: 729
-### T7 Mystical Cobblestone
-Vanilla block: Crying Obsidian
+
+**T7 Mystical Cobblestone**<br>
+Vanilla block: Crying Obsidian<br>
 Cobblestone amount: 2,187
-### T8 Draconian Cobblestone
-Vanilla block: Ancient Debris
+
+**T8 Draconian Cobblestone**<br>
+Vanilla block: Ancient Debris<br>
 Cobblestone amount: 6,561
-### T9 Impossible Cobblestone
-Vanilla block: Bedrock
+
+**T9 Impossible Cobblestone**<br>
+Vanilla block: Bedrock<br>
 Cobblestone amount: 19,683
-### T10 Terminal Cobblestone
-Vanilla block: End Portal Frame
+
+**T10 Terminal Cobblestone**<br>
+Vanilla block: End Portal Frame<br>
 Cobblestone amount: 59,049
-### Not Cobblestone
-Vanilla block: Barrier
+
+**Not Cobblestone**<br>
+Vanilla block: Barrier<br>
 Cobblestone amount: 177,147
-### Anti-Cobblestone
-Vanilla block: Command Block
+
+**Anti-Cobblestone**<br>
+Vanilla block: Command Block<br>
 Cobblestone amount: 531,441
+## Vanilla Resources
+The following vanilla resources are involved in recipes for custom resources and items:
+**Anti-Cobblestone**<br>
+**Anti-Cobblestone**<br>
+## Crafting
+3 Cobblestone will yield the next tier cobblestone.<br>
+9 Cobblestone will yield the cobblestone two tiers up.<br>
+Alternatively, use /cccraft to automatically convert all cobblestone of any type in your inventory into the highest possible tier!
