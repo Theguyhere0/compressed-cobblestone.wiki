@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 # Tools
-[[/images/cc_tools_all_small.png | All Tools]]
+[[/images/cc_tools_all_small.png | All Tools]]<br>
 With new resources come new tools! Compressed Cobblestone adds many tiers of cobblestone tools to draw players into the plugin. This page will explain the crafting and usage of these tools.
 ## Important Mechanic
 Tools may only be used if you have enough levels to do so. This restriction also affects vanilla tools. Below are the tier/type of tools and the level required to use them.<br>
@@ -69,7 +69,7 @@ Replace string with sponges.
 ### Shields
 Shields don't follow the normal progression but rather skip around in tiers. In addition, the vanilla recipe for shields has been replaced with a more difficult one (they become even more broken with this plugin's mechanics).
 #### Vanilla
-[[/images/shield_vanilla.png | Pickaxe Recipe]]
+[[/images/shield_vanilla.png | Pickaxe Recipe]]<br>
 Any type of plank can be used to craft a shield, just like the vanilla crafting recipe.
 #### Tier 5
 [[/images/shield.png | Pickaxe Recipe]]
