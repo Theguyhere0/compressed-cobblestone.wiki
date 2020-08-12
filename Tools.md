@@ -18,7 +18,7 @@ Tools may only be used if you have enough levels to do so. This restriction also
 **T9 = Level 45**<br>
 **T10 = Level 50**
 ## Crafting
-Crafting recipes for these new tools are not like the vanilla crafting recipes. Also, to discourage rushing, all tools require the previous tier of tools to craft. The previous tier of tools must not be damaged.
+Crafting recipes for these custom tools are different from the vanilla crafting recipes. Also, to discourage rushing, all tools require the previous tier of tools to craft. The previous tier of tools must not be damaged.
 
 In the following crafting depictions, cobblestones should be replaced with the respective tier of cobblestone (ex. T7 cobble for T7 pick) and tool (ex. T6 pick for T7 pick).
 ### Pickaxes
@@ -78,4 +78,4 @@ Replace gold block with diamond block.
 #### Tier 10
 Replace gold block with netherite block.
 ## Repairing
-**Do not repair tools in an anvil.** They will become useless as custom tools. Instead, repair by combining the damaged tool with the respective tier of cobblestone in a crafting grid. **Normal tools can be repaired by cobblestone and bows with a stick and string.**
+**Do not repair tools in an anvil.** They will become useless as custom tools. Instead, repair by combining the damaged tool with the respective tier of cobblestone in a crafting grid. **Normal stone tools can be repaired by cobblestone and bows with a stick and string.**
