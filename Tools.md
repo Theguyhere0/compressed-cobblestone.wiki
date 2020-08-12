@@ -3,18 +3,18 @@
 With new resources come new tools! Compressed Cobblestone adds many tiers of cobblestone tools to draw players into the plugin. This page will explain the crafting and usage of these tools.
 ## Important Mechanic
 Tools may only be used if you have enough levels to do so. This restriction also affects vanilla tools. Below are the tier/type of tools and the level required to use them.
-**T1 = Level 5**
-**T2 = Level 10**
-**Iron = Level 10**
-**T3 = Level 15**
-**T4 = Level 20**
-**Diamond = Level 20**
-**T5 = Level 25**
-**T6 = Level 30**
-**Netherite = Level 30**
-**T7 = Level 35**
-**T8 = Level 40**
-**T9 = Level 45**
+**T1 = Level 5**<br>
+**T2 = Level 10**<br>
+**Iron = Level 10**<br>
+**T3 = Level 15**<br>
+**T4 = Level 20**<br>
+**Diamond = Level 20**<br>
+**T5 = Level 25**<br>
+**T6 = Level 30**<br>
+**Netherite = Level 30**<br>
+**T7 = Level 35**<br>
+**T8 = Level 40**<br>
+**T9 = Level 45**<br>
 **T10 = Level 50**
 ## Crafting
 Crafting recipes for these new tools are not like the vanilla crafting recipes. Also, to discourage rushing, all tools require the previous tier of tools to craft. The previous tier of tools must not be damaged.
