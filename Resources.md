@@ -1,8 +1,10 @@
 [Back to Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 # Resources
-Compressed Cobblestone offers a whole new class of cobblestone resources. This page will explain these resources as well as some other resources that may be handy in other recipes.
+Compressed Cobblestone offers a whole new class of cobblestone resources. This page will explain crafting and obtaining for these resources.
 ## Custom Resources [[/images/cc_resources_all.png | All Resources]]
 The new resources added in this plugin are different tiers of compressed cobblestone. There are no textures for this plugin, so all compressed cobblestone will look like the vanilla blocks they are based on except enchanted. All compressed cobblestone will act like their vanilla blocks when placed and in the crafting table, with a few exceptions listed in the crafting sections of the wiki. **Once placed, resources will lose their value as compressed cobblestone and become their vanilla blocks.** Feel free to use them as their vanilla counterparts though (especially late game with unobtainable items).
+### Obtaining
+Compressed cobblestone can be obtained by crafting normal cobblestone or dropped when tools have certain enchantments.
 ### List of Compressed Cobblestone Tiers In Order
 **T1 Durable Cobblestone**<br>
 Vanilla block: Basalt<br>
@@ -51,11 +53,21 @@ Cobblestone amount: 177,147
 **Anti-Cobblestone**<br>
 Vanilla block: Command Block<br>
 Cobblestone amount: 531,441
-## Vanilla Resources
-The following vanilla resources are involved in recipes for custom resources and items:
-**Anti-Cobblestone**<br>
-**Anti-Cobblestone**<br>
 ## Crafting
+### Crafting Among Cobblestones
 3 Cobblestone will yield the next tier cobblestone.<br>
 9 Cobblestone will yield the cobblestone two tiers up.<br>
 Alternatively, use /cccraft to automatically convert all cobblestone of any type in your inventory into the highest possible tier!
+
+Odd tiers convert back to 3 of the previous tier.<br>
+Even tiers convert back to 9 of the cobblestone two tiers down.<br>
+### Crafting Among Other Resources
+Since most other minerals will lose value thanks to the new items, conversions to various cobblestone tiers are provided to encourage mining them. Any conversions below do not happen with the /cccraft command.
+
+**9 Coal Blocks = T5 Shiny Cobblestone**<br>
+**9 Coal Blocks = T5 Shiny Cobblestone**<br>
+**9 Coal Blocks = T5 Shiny Cobblestone**<br>
+**9 Coal Blocks = T5 Shiny Cobblestone**<br>
+**9 Coal Blocks = T5 Shiny Cobblestone**<br>
+**9 Coal Blocks = T5 Shiny Cobblestone**<br>
+**9 Coal Blocks = T5 Shiny Cobblestone**<br>
