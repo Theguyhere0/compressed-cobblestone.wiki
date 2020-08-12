@@ -64,10 +64,14 @@ Even tiers convert back to 9 of the cobblestone two tiers down.<br>
 ### Crafting Among Other Resources
 Since most other minerals will lose value thanks to the new items, conversions to various cobblestone tiers are provided to encourage mining them. Any conversions below do not happen with the /cccraft command.
 
+**3 Netherrack = Cobblestone**<br>
+**2 Blackstone = 2 Cobblestone**<br>
 **9 Coal Blocks = T5 Shiny Cobblestone**<br>
-**9 Coal Blocks = T5 Shiny Cobblestone**<br>
-**9 Coal Blocks = T5 Shiny Cobblestone**<br>
-**9 Coal Blocks = T5 Shiny Cobblestone**<br>
-**9 Coal Blocks = T5 Shiny Cobblestone**<br>
-**9 Coal Blocks = T5 Shiny Cobblestone**<br>
-**9 Coal Blocks = T5 Shiny Cobblestone**<br>
+**9 Redstone Blocks = T5 Shiny Cobblestone**<br>
+**9 Quartz Blocks = T5 Shiny Cobblestone**<br>
+**9 Lapis Blocks = T6 Blazing Cobblestone**<br>
+**9 Iron Blocks = T6 Blazing Cobblestone**<br>
+**9 Gold Blocks = T7 Mystical Cobblestone**<br>
+**9 Emerald Blocks = T8 Draconian Cobblestone**<br>
+**9 Diamond Blocks = T9 Impossible Cobblestone**<br>
+**9 Netherite Blocks = T10 Terminal Cobblestone**<br>
