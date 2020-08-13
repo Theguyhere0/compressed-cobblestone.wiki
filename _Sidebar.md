@@ -13,5 +13,5 @@
   * [Crafting](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#crafting)
   * [Repairing](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#repairing)
 * ### [Enchants](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Enchants)
-  * [Obtaining](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#obtaining)
-  * [Function](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#function)
+  * [Obtaining](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Enchants#obtaining)
+  * [Function](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Enchants#function)
