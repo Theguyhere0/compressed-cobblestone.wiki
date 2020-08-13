@@ -21,6 +21,8 @@ Crafting recipes for these custom tools are different from the vanilla crafting 
 
 In the following crafting depictions, cobblestones should be replaced with the respective tier of cobblestone (ex. T7 cobble for T7 pick) and tool (ex. T6 pick for T7 pick).
 ### Pickaxes
+#### Vanilla
+Normal stone pickaxes can no longer be crafted using blackstone. This is compensated by the 1:1 conversion between cobblestone and blackstone.
 #### Tiers 1-5
 [[/images/pick.png | Pickaxe Recipe]]
 #### Tiers 6-8
