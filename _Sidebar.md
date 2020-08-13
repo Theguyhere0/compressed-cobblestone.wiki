@@ -12,3 +12,6 @@
   * [Level Restriction Mechanics](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#level-restriction-mechanics)
   * [Crafting](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#crafting)
   * [Repairing](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#repairing)
+* ### [Enchants](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Enchants)
+  * [Obtaining](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#obtaining)
+  * [Function](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor#function)
