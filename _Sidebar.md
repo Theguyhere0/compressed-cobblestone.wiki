@@ -1,5 +1,8 @@
 ## [Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 ## Getting Started
+* ### [Players](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Players)
+  * [First Things](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Players#first-things)
+  * [The Progression](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Players#the-progression)
 ## Mechanics
 * ### [Resources](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Resources)
   * [Custom Resources](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Resources#custom-resources)
