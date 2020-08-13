@@ -15,3 +15,4 @@
 * ### [Enchants](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Enchants)
   * [Obtaining](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Enchants#obtaining)
   * [Function](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Enchants#function)
+* ### [Mobs](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Mobs)
