@@ -1,4 +1,3 @@
-[Back to Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 # Armor
 [[/images/cc_armor_all_small.png | All Armor]]<br>
 It's only natural that with new resources and tools, new armor would be needed as well. Compressed Cobblestone adds multiple tiers of cobblestone armor to balance out the insane tools. This page will explain the crafting and usage of the armor.
