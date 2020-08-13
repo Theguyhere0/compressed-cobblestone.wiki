@@ -10,4 +10,5 @@ This plugin offers new resources (all of them compressed cobblestone, just in di
 ## Getting Started
 ## Mechanics
 **[Resources](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Resources)**<br>
-**[Tools](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Tools)**
+**[Tools](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Tools)**<br>
+**[Armor](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Armor)**
