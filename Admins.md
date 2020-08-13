@@ -3,7 +3,8 @@ This page is meant to be a guide for admins installing and controlling this plug
 ## A Quick Note
 Being the first plugin I've ever made, I did not even consider making this plugin configurable. Future updates may bring configurable options, but for now, all the features come in one, inseparable package.
 ## Installation
-Once the server has been started at least once and the plugins folder has been created, simply add the CompressedCobblestoneV[version#].jar file into the folder, restart the server, and let all the files generate. As simple as that!
+Go [**here**](https://www.spigotmc.org/resources/compressed-cobblestone.82112/) to download the jar file for the plugin.
+Once the server has been started at least once and the plugins folder has been created, simply add the jar file into the folder, restart the server, and let all the files generate. As simple as that!
 ## Permissions
 There are only 4 total commands in this plugin. Two of them don't require permission, and two do.
 
