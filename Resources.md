@@ -1,4 +1,3 @@
-[Back to Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 # Resources
 Compressed Cobblestone offers a whole new class of cobblestone resources. This page will explain crafting and obtaining these resources.
 ## Custom Resources
