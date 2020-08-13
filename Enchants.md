@@ -1,4 +1,3 @@
-[Back to Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 # Enchants
 What would custom items be without custom enchants? This page will explain how all the custom enchants work.
 ## Obtaining
