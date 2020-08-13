@@ -53,6 +53,8 @@ Cobblestone amount: 177,147
 **Anti-Cobblestone**<br>
 Vanilla block: Command Block<br>
 Cobblestone amount: 531,441
+
+**One Anti-Cobblestone destroys one of any block upon right clicking it**
 ## Crafting
 ### Crafting Among Cobblestones
 3 Cobblestone will yield the next tier cobblestone.<br>
