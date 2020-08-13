@@ -1,4 +1,3 @@
-[Back to Home](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Home)
 # Tools
 [[/images/cc_tools_all_small.png | All Tools]]<br>
 With new resources come new tools! Compressed Cobblestone adds many tiers of cobblestone tools to draw players into the plugin. This page will explain the crafting and usage of these tools.
