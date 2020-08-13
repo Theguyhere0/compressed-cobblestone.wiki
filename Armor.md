@@ -2,7 +2,7 @@
 # Armor
 [[/images/cc_armor_all_small.png | All Armor]]<br>
 It's only natural that with new resources and tools, new armor would be needed as well. Compressed Cobblestone adds multiple tiers of cobblestone armor to balance out the insane tools. This page will explain the crafting and usage of the armor.
-## Important Mechanic
+## Level Restriction Mechanics
 Armor may only be used if you have enough levels to do so. This restriction also affects vanilla armor. Below are the tier/type of tools and the level required to use them.<br>
 **T1 = Level 5**<br>
 **Chainmail = Level 5**<br>
@@ -35,7 +35,7 @@ Replace blaze powder with end crystals.
 #### Not Stone Crown
 [[/images/helmet_not.png | Not Stone Helmet Recipe]]
 #### Anti-Stone Crown
-[[/images/helmet_anti.png | Anti-Stone Helmet Recipe
+[[/images/helmet_anti.png | Anti-Stone Helmet Recipe]]
 ### Chestplates
 #### Tiers 1-5
 [[/images/chestplate_1-5.png | T1-T5 Chestplate Recipe]]
