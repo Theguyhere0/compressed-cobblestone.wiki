@@ -58,7 +58,7 @@ Replace blaze powder with end crystals.
 #### Tiers 9-10
 Replace blaze powder with end crystals.
 ### Elytra
-Elytras only have tiers 9 and 10 because they are end game items.
+Elytra only have tiers 9 and 10 because they are end game items.
 #### Tier 9-10
 [[/images/elytra.png | Elytra Recipe]]
 ## Repairing
