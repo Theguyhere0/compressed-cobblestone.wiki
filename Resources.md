@@ -60,7 +60,7 @@ Cobblestone amount: 531,441
 3 Cobblestone will yield the next tier cobblestone.<br>
 [[/images/3_to_1_crafting.png | 3 to 1 Cobblestone Recipe]]<br>
 9 Cobblestone will yield the cobblestone two tiers up.<br>
-Alternatively, use /cccraft to automatically convert all cobblestone of any type in your inventory into the highest possible tier!
+Alternatively, use /cccraft to automatically convert all cobblestone of any type in your inventory (not including your off-hand) into the highest possible tier!
 
 Odd tiers convert back to 3 of the previous tier.<br>
 Even tiers convert back to 9 of the cobblestone two tiers down.<br>
