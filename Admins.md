@@ -15,7 +15,7 @@ Requires ccmaterials.use permission. Gives the player one of every compressed co
 Requires cctools.use permission. Gives the player a full set of T10 armor, T10 tools, T10 elytra, Not Stone Crown, and Anti-Stone Crown. Mostly used for developing the plugin but may be helpful to admins, so I left it in there.
 
 **/cccraft**<br>
-No permissions needed. Converts cobblestone in inventory excluding off hand from low tier to high tier. A quick way to compress cobblestone without endless trips and clicks in the crafting inventory.
+No permissions needed. Converts cobblestone in inventory excluding off-hand from low tier to high tier. A quick way to compress cobblestone without endless trips and clicks in the crafting inventory.
 
 **/cchelp**<br>
 No permissions needed. Redirects the player to this wiki for help.
