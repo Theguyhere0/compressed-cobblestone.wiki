@@ -79,4 +79,4 @@ Replace gold block with diamond block.
 #### Tier 10
 Replace gold block with netherite block.
 ## Repairing
-**Do not repair tools in an anvil.** They will become useless as custom tools. Instead, repair by combining the damaged tool with the respective tier of cobblestone in a crafting grid. **Normal stone tools can be repaired by cobblestone and bows with a stick and string.**
+**Do not repair tools in an anvil.** They will become useless as custom tools. Instead, repair by combining the damaged tool with the respective tier of cobblestone in a crafting grid. **Normal stone tools can be repaired by cobblestone, bows with a stick and string, and shields with any wooded plank.**
