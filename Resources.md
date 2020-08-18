@@ -67,6 +67,7 @@ Even tiers convert back to 9 of the cobblestone two tiers down.<br>
 ### Crafting Among Other Resources
 Since most other minerals will lose value thanks to the new items, conversions to various cobblestone tiers are provided to encourage mining them. Any conversions below do not happen with the /cccraft command.
 
+**9 Rotten flesh = Leather**<br>
 **3 Netherrack = Cobblestone** (Use the same recipe as the image above.)<br>
 **2 Blackstone = 2 Cobblestone**<br>
 **9 Coal Blocks = T5 Shiny Cobblestone**<br>
