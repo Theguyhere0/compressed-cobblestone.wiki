@@ -4,8 +4,8 @@
   * [First Things](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Players#first-things)
   * [The Progression](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Players#the-progression)
 * ### [Admins](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins)
-  * [A Quick Note](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#a-quick-note)
   * [Installation](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#installation)
+  * [Configuration](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#configuration)
   * [Permissions](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#permissions)
 ## Mechanics
 * ### [Resources](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Resources)
