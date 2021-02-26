@@ -6,7 +6,7 @@
 * ### [Admins](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins)
   * [Installation](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#installation)
   * [Configuration](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#configuration)
-  * [Permissions](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#permissions)
+  * [Commands and Permissions](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Admins#commands-and-permissions)
 ## Mechanics
 * ### [Resources](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Resources)
   * [Custom Resources](https://github.com/Theguyhere0/compressed-cobblestone/wiki/Resources#custom-resources)

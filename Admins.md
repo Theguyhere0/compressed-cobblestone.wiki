@@ -5,12 +5,16 @@ Go [**here**](https://www.spigotmc.org/resources/compressed-cobblestone.82112/) 
 Once the server has been started at least once and the plugins folder has been created, simply add the jar file into the folder, restart the server, and let all the files generate. As simple as that!
 ## Configuration
 ### If you are updating from plugin version 1.4.3 and below, please update your config.yml file.
+**If you are updating from plugin version 1.4.4, updating your config.yml file is optional as only comments were changed.**<br>
 There are several settings that can be configured for this plugin, all of which are explained in the config.yml file. Head into the plugins folder of your server, go into CompressedCobblestone, and you should find the file in there. To update the config file, simply delete the existing file and reboot the server to generate a new file. **If the console suggests an update for the config.yml file, please update to ensure compatibility and functionality.** If something happens to the config file, just go through the updating process.
-## Permissions
-Commands in this plugin begin with /cc. There are 4 commands in this plugin, two of which require permissions.
+## Commands and Permissions
+Commands in this plugin begin with /cc. There are 5 commands in this plugin, three of which require permissions.
 
 **/cc materials**<br>
 Requires `cc.materials.use` permission. Gives the player one of every compressed cobblestone as well as several other necessary materials for crafting custom items. Mostly used for developing the plugin but may be helpful to admins, so I left it in there.
+
+**/cc cobble**<br>
+Also requires `cc.materials.use` permission. Gives the player one of every compressed cobblestone. Mostly used for developing the plugin but may be helpful to admins, so I left it in there.
 
 **/cc tools [tier]**<br>
 Requires `cc.tools.use` permission. Gives the player a full set of gear from a certain tier. A second argument is required which dictates what tier of gear the player will be given. Possible tiers include "t0" through "t10", "not", and "anti". Mostly used for developing the plugin but may be helpful to admins, so I left it in there.

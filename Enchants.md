@@ -129,7 +129,7 @@ Function: Grants the player strength according to the level.
 **Stony**<br>
 Max level: 5<br>
 Found on: T2-T10 pickaxes<br>
-Function: When mining stone (and at Stony levels >2: andesite, diorite, and granite), there is a chance that compressed cobblestone will drop. Higher levels have better drop rates and higher tiers of compressed cobblestone.
+Function: When mining stone, there is a chance that compressed cobblestone will drop. Higher levels have better drop rates and higher tiers of compressed cobblestone. At levels 3 and above, the enchant also applies to andesite, diorite, and granite.
 
 **Telepathy**<br>
 Max level: 1<br>

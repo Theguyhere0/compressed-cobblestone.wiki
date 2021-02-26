@@ -60,12 +60,12 @@ Cobblestone amount: 531,441
 3 Cobblestone will yield the next tier cobblestone.<br>
 [[/images/3_to_1_crafting.png | 3 to 1 Cobblestone Recipe]]<br>
 9 Cobblestone will yield the cobblestone two tiers up.<br>
-Alternatively, use /cccraft to automatically convert all cobblestone of any type in your inventory (not including your off-hand) into the highest possible tier!
+Alternatively, use /cc craft to automatically convert all cobblestone of any type in your inventory (not including your off-hand) into the highest possible tier!
 
 Odd tiers convert back to 3 of the previous tier.<br>
 Even tiers convert back to 9 of the cobblestone two tiers down.<br>
 ### Crafting Among Other Resources
-Since most other minerals will lose value thanks to the new items, conversions to various cobblestone tiers are provided to encourage mining them. Any conversions below do not happen with the /cccraft command.
+Since most other minerals will lose value thanks to the new items, conversions to various cobblestone tiers are provided to encourage mining them. Any conversions below do not happen with the /cc craft command.
 
 **9 Rotten flesh = Leather**<br>
 **3 Netherrack = Cobblestone** (Use the same recipe as the image above.)<br>
