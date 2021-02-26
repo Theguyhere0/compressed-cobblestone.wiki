@@ -1,3 +1,4 @@
+[[/images/compressed_cobblestone_thumbnail_small.png | Compressed Cobblestone Thumbnail]]<br>
 # Welcome to Compressed Cobblestone!
 Compressed Cobblestone is a Minecraft plugin that adds a whole new dimension (not literal dimension) to Vanilla survival gameplay based completely on cobblestone!
 
