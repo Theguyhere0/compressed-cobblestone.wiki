@@ -8,3 +8,5 @@ A big thanks to [Coded Red](https://www.youtube.com/channel/UC_kPUW3XPrCCRT9a4Pn
 
 ### A Brief Overview
 This plugin offers new resources (all of them compressed cobblestone, just in different tiers), tools & armor based on these resources, crafting recipes to obtain them, custom enchants for the new items, and changes to mobs to balance the gameplay (items get very OP). For more info, read further into this wiki!
+
+Check out the [demo video](https://youtu.be/UI75ujSfUzc) for a more detailed overview.
