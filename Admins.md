@@ -4,9 +4,10 @@ This page is meant to be a guide for admins installing and using this plugin.
 Go [**here**](https://www.spigotmc.org/resources/compressed-cobblestone.82112/) to download the jar file for the plugin.
 Once the server has been started at least once and the plugins folder has been created, simply add the jar file into the folder, restart the server, and let all the files generate. As simple as that!
 ## Configuration
-### If you are updating from plugin version 1.4.3 and below, please update your config.yml file.
-**If you are updating from plugin version 1.4.4, updating your config.yml file is optional as only comments were changed.**<br>
-There are several settings that can be configured for this plugin, all of which are explained in the config.yml file. Head into the plugins folder of your server, go into CompressedCobblestone, and you should find the file in there. To update the config file, simply delete the existing file and reboot the server to generate a new file. **If the console suggests an update for the config.yml file, please update to ensure compatibility and functionality.** If something happens to the config file, just go through the updating process.
+### If you are updating from plugin version 1.4.3 and below, please update your config.yml file even though the plugin doesn't alert you.
+There are several plugin settings that can be configured for this plugin, most of which are explained in the config.yml file. Head into the plugins folder of your server, go into CompressedCobblestone, and you should find the file in there. To update the config file, simply delete the existing file and reboot the server to generate a new file. **If the console suggests an update for the config.yml file, please update to ensure compatibility and functionality.** If something happens to the config file, just go through the updating process.
+
+Certain texts that the plugin uses can also be customized using language files. Add your own translations or alterations to the `CompressedCobble/languages` folder and set the `locale` accordingly in the config file. Note that leaving an empty string in the language file will disable the display of that text. It's advised to not change the default file for your own version control and traceability reasons. To update the default language file, simply delete the existing file and perform an action that would require pulling text from a language file. **If the console suggests an update to the language files, please update to ensure compatibility and functionality.**
 ## Commands and Permissions
 Commands in this plugin begin with /cc. There are 5 commands in this plugin, three of which require permissions.
 
